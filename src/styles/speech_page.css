@@ -1,0 +1,66 @@
+.tts-model-selection {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.tts-model-label {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  font-weight: 400;
+}
+
+.tts-model-radio {
+  margin-right: 8px;
+  accent-color: #d32f2f;
+  transform: scale(1.2);
+}
+
+.tts-model-radio:checked + span {
+  font-weight: bold;
+  color: #d32f2f;
+}
+/* Style cho thanh trượt */
+input[type="range"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 150px;
+  height: 10px;
+  border-radius: 5px;
+  background: linear-gradient(to right, #d32f2f, #f44336);
+  outline: none;
+  transition: background 0.3s ease;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+/* Style cho thumb (nút kéo) */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #fff;
+  border: 2px solid #d32f2f;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #fff;
+  border: 2px solid #d32f2f;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+input[type="range"]:hover {
+  background: linear-gradient(to right, #b71c1c, #d32f2f);
+}

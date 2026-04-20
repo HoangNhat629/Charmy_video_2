@@ -1,0 +1,73 @@
+.page_404 {
+  min-height: calc(100vh - 64px);
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  padding: 20px;
+}
+
+.page_404 .content {
+  max-width: 700px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  padding: 35px;
+  color: white;
+}
+
+.image_section {
+  background-image: url('../sources/dribbble_1.gif');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 250px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.error_code {
+  font-size: 100px;
+  font-weight: 900;
+  color: #ff4b5c; /* Red gradient */
+  text-shadow: 4px 4px 20px rgba(255, 75, 92, 0.7);
+  margin: 0;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 16px 0 8px;
+  color: #fff;
+}
+
+.message {
+  font-size: 18px;
+  color: #d1d5db;
+  margin-bottom: 32px;
+}
+
+/* Custom MUI Button Styling */
+.home_button {
+  background: linear-gradient(135deg, #ff416c, #ff4b5c) !important;
+  color: white !important;
+  margin-top: 2rem !important;
+  padding: 12px 28px !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  border-radius: 10px !important;
+  text-transform: none !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 5px 15px rgba(255, 75, 92, 0.5) !important;
+}
+
+.home_button:hover {
+  background: linear-gradient(135deg, #e60026, #ff2a47) !important;
+  box-shadow: 0 7px 20px rgba(255, 42, 71, 0.6) !important;
+  transform: translateY(-3px) !important;
+}
